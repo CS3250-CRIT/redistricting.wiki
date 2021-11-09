@@ -1,0 +1,3 @@
+Here are the relevant images from our discussion on the redistricting change, the first is about our assumptions for regions, and the framework for how our generate district algorithm would work. The second image is the framework for how the graph is implemented, including the HashMap<Location, Connections> model.
+
+![](https://drive.google.com/file/d/1NXS18n93plZQA_XuVCqeDNVb1UO47JOD/view?usp=sharing)
